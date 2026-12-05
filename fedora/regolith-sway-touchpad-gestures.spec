@@ -27,8 +27,11 @@ Configurations to enable touchpad gestures
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 
 %files
+%dir /usr/share/regolith
+%dir /usr/share/regolith/sway
+%dir /usr/share/regolith/sway/config.d
 /usr/share/regolith/sway/config.d/61_touchpad_guestures
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.1-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.1-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
